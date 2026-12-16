@@ -48,11 +48,11 @@ real params example:
 Clone and build the tool:
 
 ```bash
-git clone https://github.com/oxylabs/gohttp3viaSOCKS5UDP.git
-cd gohttp3viaSOCKS5UDP
+git clone https://github.com/oxylabs/gohttp3viasocks5udp.git
+cd gohttp3viasocks5udp
 go build -o http3viasocks5udp .
 ```
-Or download a pre-built binary from the [releases page](https://github.com/oxylabs/gohttp3viaSOCKS5UDP/releases/latest).
+Or download a pre-built binary from the [releases page](https://github.com/oxylabs/gohttp3viasocks5udp/releases/latest).
 
 ## Integration
 
